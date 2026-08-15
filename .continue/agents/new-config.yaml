@@ -1,0 +1,19 @@
+name: My Local Config
+version: 0.0.1
+schema: v1
+
+models:
+  # The heavy hitter for your sidebar chat and code edits
+  - name: "Qwen 14B (Chat)"
+    provider: ollama
+    model: qwen2.5-coder:14b
+    roles:
+      - chat
+      - edit
+
+  # The fast model dedicated to instant inline completions
+  - name: "Qwen 7B (Autocomplete)"
+    provider: ollama
+    model: qwen2.5-coder:7b
+    roles:
+      - autocomplete
